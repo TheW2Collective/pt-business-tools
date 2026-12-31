@@ -1,0 +1,438 @@
+{
+ "source": "Banco de Portugal, \"Lista IBAN\" (listaiban.xls), column \"Código de Banco válido no IBAN\"",
+ "url": "https://www.bportugal.pt/sites/default/files/listaiban.xls",
+ "spec": "https://www.bportugal.pt/sites/default/files/anexos/documentos-relacionados/international_bank_account_number_pt.pdf",
+ "listUpdated": "2026-12-04",
+ "read": "2026-12-23",
+ "recheck": "quarterly (January, April, July, October)",
+ "notes": [
+  "0079(4)",
+  "(1) O mesmo código de banco no IBAN pode ser utilizado por diferentes agentes financeiros do mesmo Grupo bancário. The same IBAN Bank Identifier may be used by different institutions of the same banking group.",
+  "(2) São listadas as instituições identificadas no n.º 1 do Artigo 11.º do Regime Jurídico dos Serviços de Pagamento e da Moeda Eletrónica (aprovado pelo Decreto-Lei n.º 91/2018 de 12 de novembro), exceto as Sociedades Financeiras com sede em Portugal cujo objeto compreenda a prestação de serviços de pagamento, referidas na alínea d), ou seja, aquelas que constam do n.º 1 da alínea b) do Artigo 6.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras (aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro). Algumas destas instituições podem não prestar efetivamente serviços de pagamento. Também não estão incluídas as Instituições que operam em Portugal em regime de Livre Prestação de Serviços. / All institutions considered under point 1 of Article 11 from Decree-Law n.º 91/2018, of 12 November, are listed (point 1 of Article 1 of the Directive (EU) 2015/2366 of the European Parliament and of the Council of 25 November 2015), except those included in point d), that are listed under point 1 of Article 6 (b) of Decree-Law 298/92 of 31 December. Some of these institutions may not effectively provide payment services. Also not included Institutions in exercice of freedom to Provide Services.",
+  "(3) O mesmo agente financeiro pode utilizar diferentes códigos de banco no IBAN (por exemplo na sequência de processos de fusão entre instituições). One institution may use different IBAN Bank Identifiers (for example as result of a mergers between institutions).",
+  "(4) Em 21 de novembro de 2025, verificou-se uma integração da entidade com o código 0079, na entidade com o código 0170. Por um período transitório, os códigos IBAN associados ao código 0079 permanecerão válidos. On November 21, 2025, there was an integration of the entity with code 0079 into the entity with code 0170. For a transitional period, the IBAN codes associated with code 0079 will remain valid.",
+  "Última atualização / Last updated"
+ ],
+ "banks": {
+  "0001": {
+   "name": "BANCO DE PORTUGAL, EP",
+   "type": "Banco Central"
+  },
+  "0005": {
+   "name": "ABANCA SERVICIOS FINANCIEROS, E.F.C., S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições financeiras filiais de instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0007": {
+   "name": "NOVO BANCO, S.A.",
+   "type": "Bancos"
+  },
+  "0008": {
+   "name": "BANCO BAI EUROPA S.A.",
+   "type": "Bancos"
+  },
+  "0010": {
+   "name": "BANCO BPI S.A.",
+   "type": "Bancos"
+  },
+  "0014": {
+   "name": "BANCO INVEST, SA",
+   "type": "Bancos"
+  },
+  "0018": {
+   "name": "BANCO SANTANDER TOTTA, S.A.",
+   "type": "Bancos"
+  },
+  "0019": {
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A., SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0022": {
+   "name": "BANCO DO BRASIL AG - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0023": {
+   "name": "BANCO ACTIVOBANK, S.A.",
+   "type": "Bancos"
+  },
+  "0025": {
+   "name": "CAIXA - BANCO DE INVESTIMENTO, S.A.",
+   "type": "Bancos"
+  },
+  "0032": {
+   "name": "BARCLAYS BANK IRELAND PLC - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0033": {
+   "name": "BANCO COMERCIAL PORTUGUÊS, SA",
+   "type": "Bancos"
+  },
+  "0034": {
+   "name": "BNP PARIBAS",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0035": {
+   "name": "CAIXA GERAL DE DEPÓSITOS, S.A.",
+   "type": "Bancos"
+  },
+  "0036": {
+   "name": "CAIXA ECONÓMICA MONTEPIO GERAL, CAIXA ECONÓMICA BANCÁRIA, SA",
+   "type": "Caixas Económicas"
+  },
+  "0043": {
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0045": {
+   "name": "Caixa Central e Caixas de Crédito Agrícola Mútuo",
+   "type": "Caixa Central e Caixas de Crédito Agrícola Mútuo",
+   "shared": 68
+  },
+  "0047": {
+   "name": "HAITONG BANK, S.A.",
+   "type": "Bancos"
+  },
+  "0048": {
+   "name": "BANCO FINANTIA, SA",
+   "type": "Bancos"
+  },
+  "0059": {
+   "name": "CAIXA ECONÓMICA DA MISERICÓRDIA DE ANGRA DO HEROÍSMO, CAIXA ECONÓMICA BANCÁRIA, SA",
+   "type": "Caixas Económicas"
+  },
+  "0061": {
+   "name": "BANCO DE INVESTIMENTO GLOBAL S.A.",
+   "type": "Bancos"
+  },
+  "0063": {
+   "name": "BISON BANK, S.A.",
+   "type": "Bancos"
+  },
+  "0064": {
+   "name": "BANCO PORTUGUÊS DE GESTÃO S.A.",
+   "type": "Bancos"
+  },
+  "0065": {
+   "name": "BEST - BANCO ELECTRÓNICO DE SERVIÇO TOTAL, SA",
+   "type": "Bancos"
+  },
+  "0073": {
+   "name": "SANTANDER CONSUMER FINANCE S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0097": {
+   "name": "CAIXA DE CRÉDITO AGRÍCOLA MÚTUO DA CHAMUSCA, CRL",
+   "type": "Caixa Central e Caixas de Crédito Agrícola Mútuo"
+  },
+  "0098": {
+   "name": "CAIXA DE CRÉDITO AGRÍCOLA MÚTUO DE BOMBARRAL, CRL",
+   "type": "Caixa Central e Caixas de Crédito Agrícola Mútuo"
+  },
+  "0160": {
+   "name": "NOVO BANCO DOS AÇORES, SA",
+   "type": "Bancos"
+  },
+  "0169": {
+   "name": "CITIBANK EUROPE PLC, SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0170": {
+   "name": "ABANCA PORTUGAL, S.A.",
+   "type": "Bancos"
+  },
+  "0171": {
+   "name": "RCI BANQUE SUCURSAL PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0172": {
+   "name": "BMW BANK GMBH, SUCURSAL PORTUGUESA",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0173": {
+   "name": "EDMOND DE ROTHSCHILD (EUROPE) SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0189": {
+   "name": "BANCO ATLÂNTICO EUROPA, SA",
+   "type": "Bancos"
+  },
+  "0191": {
+   "name": "BNI - BANCO DE NEGÓCIOS INTERNACIONAL (EUROPA), S.A.",
+   "type": "Bancos"
+  },
+  "0193": {
+   "name": "BANCO CTT, S.A.",
+   "type": "Bancos"
+  },
+  "0235": {
+   "name": "BANCO L.J. CARREGOSA, SA",
+   "type": "Bancos"
+  },
+  "0238": {
+   "name": "BNP PARIBAS LEASE GROUP SA",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0246": {
+   "name": "BANCO PRIMUS, SA",
+   "type": "Bancos"
+  },
+  "0259": {
+   "name": "DE LAGE LANDEN INTERNATIONAL B.V. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0264": {
+   "name": "VOLKSWAGEN BANK GMBH - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0266": {
+   "name": "BANK OF CHINA (EUROPE) S.A. LISBON BRANCH - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0267": {
+   "name": "UBS EUROPE SE - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0269": {
+   "name": "BANKINTER, S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0271": {
+   "name": "TOYOTA KREDITBANK GMBH - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0272": {
+   "name": "WIZINK BANK, S.A.U. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0274": {
+   "name": "CECABANK, S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0275": {
+   "name": "BANCO DE SABADELL - S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0276": {
+   "name": "BFF BANK S.P.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0278": {
+   "name": "GRENKE BANK AG - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0280": {
+   "name": "EFG BANK (LUXEMBOURG) S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0281": {
+   "name": "CAJA RURAL DEL SUR, SOCIEDAD COOPERATIVA DE CRÉDITO – SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0282": {
+   "name": "CA INDOSUEZ WEALTH (EUROPE) – SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0283": {
+   "name": "BANK JULIUS BAER EUROPE S.A., SUCURSAL PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0284": {
+   "name": "BTG PACTUAL EUROPE S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0285": {
+   "name": "ITAÚ EUROPE S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0286": {
+   "name": "TRADE REPUBLIC BANK GMBH, SUCURSAL EM PORTUGAL",
+   "type": "Instituições de Crédito com sede na UE - Sucursais em PT"
+  },
+  "0305": {
+   "name": "321CRÉDITO, INSTITUIÇÃO FINANCEIRA DE CRÉDITO S.A.",
+   "type": "Instituições Financeiras de Crédito"
+  },
+  "0314": {
+   "name": "SOFID - SOCIEDADE PARA O FINANCIAMENTO DO DESENVOLVIMENTO, INSTITUIÇÃO FINANCEIRA DE CRÉDITO, SA",
+   "type": "Instituições Financeiras de Crédito"
+  },
+  "0329": {
+   "name": "REALTRANSFER - INSTITUIÇÃO DE PAGAMENTO, SA",
+   "type": "Instituições de Pagamento"
+  },
+  "0500": {
+   "name": "ING BANK N.V. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0642": {
+   "name": "BNP PARIBAS FACTOR S.A. – SUCURSAL EM PORTUGAL",
+   "type": "Instituições financeiras filiais de instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0698": {
+   "name": "UNICRE - INSTITUIÇÃO FINANCEIRA DE CRÉDITO, S.A.",
+   "type": "Instituições Financeiras de Crédito"
+  },
+  "0771": {
+   "name": "CRÉDIT AGRICOLE LEASING & FACTORING, S.A. – SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0780": {
+   "name": "CA AUTO BANK S.P.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0781": {
+   "name": "AGENCIA DE GESTAO DA TESOURARIA E DA DIVIDA PUBLICA - IGCP, E.P.E.",
+   "type": "Entidade Gestora da Tesouraria e da Divida Publica"
+  },
+  "0796": {
+   "name": "MONTEPIO CRÉDITO - INSTITUIÇÃO FINANCEIRA DE CRÉDITO, S.A.",
+   "type": "Instituições Financeiras de Crédito"
+  },
+  "0800": {
+   "name": "BBVA, INSTITUIÇÃO FINANCEIRA DE CRÉDITO S.A.",
+   "type": "Instituições Financeiras de Crédito"
+  },
+  "0812": {
+   "name": "NOVACÂMBIOS - INSTITUIÇÃO DE PAGAMENTO, S.A.",
+   "type": "Instituições de Pagamento"
+  },
+  "0824": {
+   "name": "UNICÂMBIO - INSTITUIÇÃO DE PAGAMENTO, S.A.",
+   "type": "Instituições de Pagamento"
+  },
+  "0848": {
+   "name": "BNP PARIBAS PERSONAL FINANCE, S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0881": {
+   "name": "ONEY BANK - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "0916": {
+   "name": "BANCO CREDIBOM, SA",
+   "type": "Bancos"
+  },
+  "0921": {
+   "name": "COFIDIS",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "2307": {
+   "name": "LUMON FX EUROPE LIMITED - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de moeda eletrónica com sede na UE - Sucursais em PT"
+  },
+  "3560": {
+   "name": "REVOLUT BANK UAB - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "3574": {
+   "name": "YOUNITED S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "3581": {
+   "name": "UNION BANCAIRE PRIVÉE (EUROPE), S.A. – SUCURSAL EM PORTUGAL",
+   "type": "Instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "5180": {
+   "name": "CAIXA DE CRÉDITO AGRÍCOLA MÚTUO DE LEIRIA, CRL",
+   "type": "Caixa Central e Caixas de Crédito Agrícola Mútuo"
+  },
+  "5200": {
+   "name": "CAIXA DE CRÉDITO AGRÍCOLA MÚTUO DE MAFRA, CRL",
+   "type": "Caixa Central e Caixas de Crédito Agrícola Mútuo"
+  },
+  "5340": {
+   "name": "CAIXA DE CRÉDITO AGRÍCOLA MÚTUO DE TORRES VEDRAS, C.R.L",
+   "type": "Caixa Central e Caixas de Crédito Agrícola Mútuo"
+  },
+  "5564": {
+   "name": "CAIXABANK PAYMENTS & CONSUMER, E.F.C. EP S.A. - SUCURSAL EM PORTUGAL",
+   "type": "Instituições financeiras filiais de instituições de crédito com sede na UE - Sucursais em PT"
+  },
+  "5810": {
+   "name": "FINANCIÈRE DES PAIEMENTS ÉLECTRONIQUES SAS - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de pagamento com sede na UE - Sucursais em PT"
+  },
+  "5826": {
+   "name": "EBURY PARTNERS BELGIUM - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de pagamento com sede na UE - Sucursais em PT"
+  },
+  "5845": {
+   "name": "UNIFIEDPOST PAYMENTS - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de pagamento com sede na UE - Sucursais em PT"
+  },
+  "7500": {
+   "name": "UNIVERSO, IME, S.A.",
+   "type": "Instituições de moeda eletrónica com sede em Portugal"
+  },
+  "7501": {
+   "name": "MARTRUST EUROPE, S.A.",
+   "type": "Instituições de moeda eletrónica com sede em Portugal"
+  },
+  "7837": {
+   "name": "VIVABANK SINGLE MEMBER BANKING S.A",
+   "type": "Instituições de crédito com sede na UE - Livre prestação de serviços em PT"
+  },
+  "7972": {
+   "name": "CURRENCIES DIRECT SPAIN, EDE, S.L., SUCURSAL EM PORTUGAL",
+   "type": "Instituições de moeda eletrónica com sede na UE - Sucursais em PT"
+  },
+  "8115": {
+   "name": "CTT - CORREIOS DE PORTUGAL, SA",
+   "type": "Entidades de Servicos Postais Prestadoras de Servicos Financeiros"
+  },
+  "8700": {
+   "name": "LUSOPAY, INSTITUIÇÃO DE PAGAMENTO, LDA",
+   "type": "Instituições de Pagamento"
+  },
+  "8701": {
+   "name": "PAYSHOP (PORTUGAL), S.A.",
+   "type": "Instituições de Pagamento"
+  },
+  "8703": {
+   "name": "SIBS PAGAMENTOS, S.A.",
+   "type": "Instituições de Pagamento"
+  },
+  "8705": {
+   "name": "ALTICE PAY, S.A.",
+   "type": "Instituições de Pagamento"
+  },
+  "8706": {
+   "name": "EASYPAY - INSTITUIÇÃO DE PAGAMENTO, LDA",
+   "type": "Instituições de Pagamento"
+  },
+  "8707": {
+   "name": "IFTHENPAY, LDA",
+   "type": "Instituições de Pagamento"
+  },
+  "8708": {
+   "name": "MAXPAY - INSTITUIÇÃO DE PAGAMENTO, LDA",
+   "type": "Instituições de Pagamento"
+  },
+  "8709": {
+   "name": "EUPAGO - INSTITUIÇÃO DE PAGAMENTO, LDA",
+   "type": "Instituições de Pagamento"
+  },
+  "8710": {
+   "name": "PAYPAYUE - INSTITUIÇÃO DE PAGAMENTO, UNIPESSOAL, LDA",
+   "type": "Instituições de Pagamento"
+  },
+  "8711": {
+   "name": "RAIZE - INSTITUIÇÃO DE PAGAMENTOS, SA",
+   "type": "Instituições de Pagamento"
+  },
+  "8714": {
+   "name": "VIA VERDE PAY, S.A.",
+   "type": "Instituições de Pagamento"
+  },
+  "8863": {
+   "name": "MONTY GLOBAL PAYMENTS S.A. UNIPESSOAL - SUCURSAL EM PORTUGAL",
+   "type": "Instituições de pagamento com sede na UE - Sucursais em PT"
+  }
+ },
+ "former": {
+  "0079": {
+   "mergedInto": "0170",
+   "on": "2025-11-21",
+   "note": "note (4) of the list: IBANs with 0079 stay valid for a transition period"
+  }
+ }
+}

@@ -1,0 +1,602 @@
+[
+{
+"name": "worked ex1 dl62",
+"cents": 100000,
+"due": "2026-07-31",
+"paid": "2026-09-29",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 1710
+},
+{
+"name": "worked ex1 s3",
+"cents": 100000,
+"due": "2026-07-31",
+"paid": "2026-09-29",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 1545
+},
+{
+"name": "worked ex2 across 1 Jul",
+"cents": 250000,
+"due": "2026-06-15",
+"paid": "2026-08-14",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 4248
+},
+{
+"name": "worked ex3 civil",
+"cents": 80000,
+"due": "2026-03-10",
+"paid": "2026-06-08",
+"kind": "civil",
+"contractRate": null,
+"actual": false,
+"interest": 789
+},
+{
+"name": "one day into 2026-1",
+"cents": 100000,
+"due": "2025-12-31",
+"paid": "2026-01-01",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 28
+},
+{
+"name": "one day into 2026-2",
+"cents": 100000,
+"due": "2026-06-30",
+"paid": "2026-07-01",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 28
+},
+{
+"name": "due on last day of a semester",
+"cents": 123456,
+"due": "2024-06-30",
+"paid": "2024-07-31",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 1180
+},
+{
+"name": "due on first day of a semester",
+"cents": 123456,
+"due": "2024-07-01",
+"paid": "2024-07-31",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 1142
+},
+{
+"name": "leap February 2024 /365",
+"cents": 1000000,
+"due": "2024-02-27",
+"paid": "2024-03-01",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 1027
+},
+{
+"name": "leap February 2024 /366",
+"cents": 1000000,
+"due": "2024-02-27",
+"paid": "2024-03-01",
+"kind": "dl62",
+"contractRate": null,
+"actual": true,
+"interest": 1025
+},
+{
+"name": "whole leap year 2024 /365",
+"cents": 1000000,
+"due": "2023-12-31",
+"paid": "2024-12-31",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 124082
+},
+{
+"name": "whole leap year 2024 /366",
+"cents": 1000000,
+"due": "2023-12-31",
+"paid": "2024-12-31",
+"kind": "dl62",
+"contractRate": null,
+"actual": true,
+"interest": 123743
+},
+{
+"name": "across 1 Jan 2023 rate jump",
+"cents": 500000,
+"due": "2022-12-01",
+"paid": "2023-02-01",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 7890
+},
+{
+"name": "2020 to 2026, all 14 semesters",
+"cents": 1000000,
+"due": "2019-12-31",
+"paid": "2026-12-31",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 686082
+},
+{
+"name": "contract rate 5 %",
+"cents": 100000,
+"due": "2026-06-15",
+"paid": "2026-08-14",
+"kind": "dl62",
+"contractRate": 5,
+"actual": false,
+"interest": 822
+},
+{
+"name": "contract rate 12.75 % across 1 Jan",
+"cents": 333333,
+"due": "2025-11-30",
+"paid": "2026-02-28",
+"kind": "s3",
+"contractRate": 12.75,
+"actual": false,
+"interest": 10479
+},
+{
+"name": "civil across 2024 leap day",
+"cents": 50000,
+"due": "2024-02-01",
+"paid": "2024-04-01",
+"kind": "civil",
+"contractRate": null,
+"actual": false,
+"interest": 329
+},
+{
+"name": "one cent",
+"cents": 1,
+"due": "2026-01-01",
+"paid": "2026-12-31",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 0
+},
+{
+"name": "big amount",
+"cents": 9999999999,
+"due": "2021-03-15",
+"paid": "2026-11-20",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 5779616438
+},
+{
+"name": "random 19",
+"cents": 468888359,
+"due": "2020-03-25",
+"paid": "2020-08-12",
+"kind": "civil",
+"contractRate": 16.88,
+"actual": false,
+"interest": 30358273
+},
+{
+"name": "random 20",
+"cents": 309683276,
+"due": "2024-11-11",
+"paid": "2025-07-01",
+"kind": "civil",
+"contractRate": null,
+"actual": true,
+"interest": 7868955
+},
+{
+"name": "random 21",
+"cents": 263790409,
+"due": "2020-02-24",
+"paid": "2021-09-20",
+"kind": "dl62",
+"contractRate": 8.5,
+"actual": false,
+"interest": 35261189
+},
+{
+"name": "random 22",
+"cents": 198999798,
+"due": "2022-02-27",
+"paid": "2023-01-10",
+"kind": "civil",
+"contractRate": null,
+"actual": false,
+"interest": 6913198
+},
+{
+"name": "random 23",
+"cents": 89886065,
+"due": "2022-03-16",
+"paid": "2022-07-14",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 2068611
+},
+{
+"name": "random 24",
+"cents": 260291113,
+"due": "2022-04-18",
+"paid": "2023-10-31",
+"kind": "dl62",
+"contractRate": null,
+"actual": true,
+"interest": 38740588
+},
+{
+"name": "random 25",
+"cents": 481511891,
+"due": "2023-09-22",
+"paid": "2025-12-01",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 112254933
+},
+{
+"name": "random 26",
+"cents": 482165102,
+"due": "2024-01-02",
+"paid": "2025-01-13",
+"kind": "dl62",
+"contractRate": null,
+"actual": true,
+"interest": 61250080
+},
+{
+"name": "random 27",
+"cents": 469703240,
+"due": "2022-06-19",
+"paid": "2024-11-08",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 111638165
+},
+{
+"name": "random 28",
+"cents": 284627243,
+"due": "2023-11-11",
+"paid": "2024-10-10",
+"kind": "dl62",
+"contractRate": null,
+"actual": true,
+"interest": 32087785
+},
+{
+"name": "random 29",
+"cents": 292790809,
+"due": "2022-06-09",
+"paid": "2024-09-12",
+"kind": "dl62",
+"contractRate": 18.69,
+"actual": true,
+"interest": 123733133
+},
+{
+"name": "random 30",
+"cents": 164005593,
+"due": "2023-02-20",
+"paid": "2024-12-11",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 32338308
+},
+{
+"name": "random 31",
+"cents": 151805629,
+"due": "2021-04-28",
+"paid": "2022-02-25",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 8821363
+},
+{
+"name": "random 32",
+"cents": 1285462,
+"due": "2023-05-13",
+"paid": "2023-10-31",
+"kind": "civil",
+"contractRate": null,
+"actual": false,
+"interest": 24089
+},
+{
+"name": "random 33",
+"cents": 271038835,
+"due": "2021-08-11",
+"paid": "2021-09-04",
+"kind": "dl62",
+"contractRate": null,
+"actual": true,
+"interest": 1425739
+},
+{
+"name": "random 34",
+"cents": 207170360,
+"due": "2021-07-01",
+"paid": "2023-10-10",
+"kind": "dl62",
+"contractRate": 19.54,
+"actual": false,
+"interest": 92163793
+},
+{
+"name": "random 35",
+"cents": 38480943,
+"due": "2024-08-11",
+"paid": "2025-06-22",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 3867546
+},
+{
+"name": "random 36",
+"cents": 273079956,
+"due": "2021-09-12",
+"paid": "2023-12-16",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 57821875
+},
+{
+"name": "random 37",
+"cents": 90852125,
+"due": "2024-10-09",
+"paid": "2026-08-01",
+"kind": "s3",
+"contractRate": 13.19,
+"actual": false,
+"interest": 21701436
+},
+{
+"name": "random 38",
+"cents": 144739039,
+"due": "2022-06-28",
+"paid": "2023-12-16",
+"kind": "dl62",
+"contractRate": null,
+"actual": true,
+"interest": 21478877
+},
+{
+"name": "random 39",
+"cents": 484048285,
+"due": "2021-12-05",
+"paid": "2023-08-13",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 65518919
+},
+{
+"name": "random 40",
+"cents": 144374301,
+"due": "2023-09-19",
+"paid": "2023-11-30",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 3417518
+},
+{
+"name": "random 41",
+"cents": 388314319,
+"due": "2022-05-26",
+"paid": "2023-04-22",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 31150256
+},
+{
+"name": "random 42",
+"cents": 420458062,
+"due": "2025-09-24",
+"paid": "2026-06-16",
+"kind": "civil",
+"contractRate": null,
+"actual": true,
+"interest": 12210563
+},
+{
+"name": "random 43",
+"cents": 71322362,
+"due": "2022-12-31",
+"paid": "2023-12-05",
+"kind": "dl62",
+"contractRate": 15.51,
+"actual": false,
+"interest": 10274113
+},
+{
+"name": "random 44",
+"cents": 25106223,
+"due": "2021-09-22",
+"paid": "2022-06-27",
+"kind": "s3",
+"contractRate": 0.46,
+"actual": false,
+"interest": 87961
+},
+{
+"name": "random 45",
+"cents": 67025714,
+"due": "2022-11-09",
+"paid": "2023-03-28",
+"kind": "s3",
+"contractRate": 16.82,
+"actual": false,
+"interest": 4293282
+},
+{
+"name": "random 46",
+"cents": 371660851,
+"due": "2021-06-16",
+"paid": "2022-10-12",
+"kind": "civil",
+"contractRate": null,
+"actual": false,
+"interest": 19672569
+},
+{
+"name": "random 47",
+"cents": 361193104,
+"due": "2024-07-07",
+"paid": "2026-04-02",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 62875308
+},
+{
+"name": "random 48",
+"cents": 121794726,
+"due": "2025-01-16",
+"paid": "2026-09-08",
+"kind": "civil",
+"contractRate": 17.34,
+"actual": false,
+"interest": 34716502
+},
+{
+"name": "random 49",
+"cents": 276716250,
+"due": "2026-04-29",
+"paid": "2026-05-19",
+"kind": "s3",
+"contractRate": 8.04,
+"actual": false,
+"interest": 1219068
+},
+{
+"name": "random 50",
+"cents": 487043483,
+"due": "2025-04-08",
+"paid": "2025-07-30",
+"kind": "dl62",
+"contractRate": null,
+"actual": false,
+"interest": 16412031
+},
+{
+"name": "random 51",
+"cents": 80033907,
+"due": "2022-04-17",
+"paid": "2022-12-31",
+"kind": "s3",
+"contractRate": null,
+"actual": true,
+"interest": 3960034
+},
+{
+"name": "random 52",
+"cents": 205919805,
+"due": "2021-08-10",
+"paid": "2022-06-20",
+"kind": "civil",
+"contractRate": null,
+"actual": false,
+"interest": 7085898
+},
+{
+"name": "random 53",
+"cents": 155176905,
+"due": "2020-08-21",
+"paid": "2021-01-13",
+"kind": "civil",
+"contractRate": null,
+"actual": false,
+"interest": 2465825
+},
+{
+"name": "random 54",
+"cents": 164417864,
+"due": "2020-03-31",
+"paid": "2020-10-19",
+"kind": "civil",
+"contractRate": null,
+"actual": false,
+"interest": 3639716
+},
+{
+"name": "random 55",
+"cents": 113969642,
+"due": "2022-01-27",
+"paid": "2022-06-04",
+"kind": "civil",
+"contractRate": null,
+"actual": false,
+"interest": 1598697
+},
+{
+"name": "random 56",
+"cents": 233409744,
+"due": "2022-09-08",
+"paid": "2023-03-22",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 10023829
+},
+{
+"name": "random 57",
+"cents": 137730492,
+"due": "2024-01-15",
+"paid": "2025-02-02",
+"kind": "dl62",
+"contractRate": 5.17,
+"actual": false,
+"interest": 7491331
+},
+{
+"name": "random 58",
+"cents": 158105259,
+"due": "2022-04-19",
+"paid": "2024-08-09",
+"kind": "s3",
+"contractRate": null,
+"actual": false,
+"interest": 34993242
+},
+{
+"name": "random 59",
+"cents": 153746664,
+"due": "2021-12-05",
+"paid": "2022-12-23",
+"kind": "dl62",
+"contractRate": 3.61,
+"actual": true,
+"interest": 5823966
+}
+]

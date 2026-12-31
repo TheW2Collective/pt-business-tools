@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+# notice PDFs and their text, downloaded only to rebuild data/rates.json (scripts/rates.py)
+dl/
+# files written by examples/wifi-card.node.js
+wifi.svg
+wifi.png

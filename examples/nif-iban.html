@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIF and IBAN check, example</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>NIF and IBAN check</h1>
+<p class="note">Type a Portuguese NIF or NIPC, an IBAN or a NIB, one per line. Nothing is sent: the check runs in this page.
+Serve the repository folder (for example <code>python3 -m http.server</code>) so the bank list loads; opened as a file, the checks still run without bank names.</p>
+<form id="f">
+  <label for="v">Numbers</label>
+  <textarea id="v" rows="4">123456789
+PT50 1234 4321 1234 5678 9017 2</textarea>
+  <button>Check</button>
+</form>
+<output id="out" aria-live="polite"></output>
+<script src="../src/nif-iban.js"></script>
+<script>
+  var data = {};
+  Promise.all(['../data/banks.json', '../data/iban-countries.json'].map(function (u) {
+    return fetch(u).then(function (r) { return r.json(); });
+  })).then(function (d) { data = { banks: d[0], countries: d[1] }; }).catch(function () {});
+
+  document.getElementById('f').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var list = W2Check.checkList(document.getElementById('v').value, data);
+    var lines = list.rows.map(function (r) {
+      var w = W2Check.describe(r, 'en');
+      return w.title + '\n  ' + w.reason + (w.details.length ? ' ' + w.details.join('; ') : '');
+    });
+    document.getElementById('out').textContent = lines.join('\n') +
+      '\n\nA right check digit does not prove that the number exists or who it belongs to.';
+  });
+</script>
+</body>
+</html>

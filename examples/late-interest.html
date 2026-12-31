@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Late-payment interest in Portugal, example</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Late-payment interest (juros de mora)</h1>
+<p class="note">Serve the repository folder (for example <code>python3 -m http.server</code> from its root, then open
+<code>/examples/late-interest.html</code>): the page reads <code>data/rates.json</code>. This is a calculation, not legal advice.</p>
+<form id="f">
+  <label for="amount">Amount (EUR)</label>
+  <input id="amount" inputmode="decimal" value="1000">
+  <label for="kind">Kind of debt</label>
+  <select id="kind">
+    <option value="dl62">Between businesses, or a business and a public body (DL 62/2013)</option>
+    <option value="s3">Other debt owed to a commercial business</option>
+    <option value="civil">Civil debt, for example owed by a private person</option>
+  </select>
+  <label for="due">Due date</label>
+  <input id="due" type="date" value="2026-07-31">
+  <label for="paid">Paid on</label>
+  <input id="paid" type="date" value="2026-09-29">
+  <button>Work it out</button>
+</form>
+<output id="out" aria-live="polite"></output>
+<script src="../src/late-interest.js"></script>
+<script>
+  var rates = null;
+  fetch('../data/rates.json').then(function (r) { return r.json(); }).then(function (d) { rates = d; })
+    .catch(function () { document.getElementById('out').textContent = 'Could not read data/rates.json: serve the folder over http.'; });
+
+  document.getElementById('f').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!rates) return;
+    var cents = Math.round(parseFloat(document.getElementById('amount').value.replace(/\s/g, '').replace(',', '.')) * 100);
+    var r = W2Juros.calc({
+      cents: cents,
+      kind: document.getElementById('kind').value,
+      due: document.getElementById('due').value,
+      paid: document.getElementById('paid').value
+    }, rates);
+    if (!r.ok) { document.getElementById('out').textContent = W2Juros.message(r, 'en'); return; }
+    var w = W2Juros.describe(r, 'en');
+    document.getElementById('out').textContent = [w.headline].concat(w.segments, [w.dueNote, w.sources]).filter(Boolean).join('\n');
+  });
+</script>
+</body>
+</html>

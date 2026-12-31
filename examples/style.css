@@ -1,0 +1,7 @@
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; background: #fff; }
+label { display: block; margin: .75rem 0 .25rem; font-weight: 600; }
+input, select, textarea { font: inherit; padding: .4rem .5rem; width: 100%; box-sizing: border-box; border: 1px solid #bbb; border-radius: 4px; }
+button { font: inherit; margin-top: 1rem; padding: .5rem 1rem; border: 0; border-radius: 4px; background: #1a1a1a; color: #fff; cursor: pointer; }
+output { display: block; margin-top: 1.25rem; white-space: pre-line; }
+.note { color: #555; font-size: .9rem; }
+.qr svg { width: 220px; height: 220px; margin-top: 1rem; }

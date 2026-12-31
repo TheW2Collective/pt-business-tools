@@ -1,0 +1,34 @@
+{
+  "name": "pt-business-tools",
+  "version": "1.0.0",
+  "description": "Portuguese business checks in plain JavaScript: NIF/NIPC and IBAN/NIB check digits, late-payment interest (juros de mora) with the official semester rates, and a Wi-Fi QR code card. No dependencies.",
+  "private": false,
+  "type": "commonjs",
+  "main": "src/nif-iban.js",
+  "exports": {
+    "./nif-iban": "./src/nif-iban.js",
+    "./late-interest": "./src/late-interest.js",
+    "./wifi-card": "./src/wifi-card.js",
+    "./data/banks.json": "./data/banks.json",
+    "./data/iban-countries.json": "./data/iban-countries.json",
+    "./data/rates.json": "./data/rates.json"
+  },
+  "files": ["src/", "data/", "LICENSE", "README.md", "README.pt.md"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["portugal", "nif", "nipc", "iban", "nib", "validator", "juros-de-mora", "late-payment-interest", "qr-code", "wifi"],
+  "author": "The W2 Collective (https://thew2collective.com/)",
+  "license": "MIT",
+  "homepage": "https://github.com/TheW2Collective/pt-business-tools#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheW2Collective/pt-business-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TheW2Collective/pt-business-tools/issues"
+  }
+}

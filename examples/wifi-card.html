@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wi-Fi QR code, example</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Wi-Fi QR code</h1>
+<p class="note">Works opened straight from the folder. Nothing you type leaves this page.</p>
+<form id="f">
+  <label for="ssid">Network name</label>
+  <input id="ssid" value="Casa da Praia" autocomplete="off">
+  <label for="pw">Password</label>
+  <input id="pw" value="sol-e-mar-2027" autocomplete="off">
+  <label for="sec">Security</label>
+  <select id="sec">
+    <option value="WPA">WPA / WPA2 / WPA3</option>
+    <option value="nopass">Open network, no password</option>
+    <option value="WEP">WEP (old)</option>
+  </select>
+  <label><input id="hidden" type="checkbox" style="width:auto"> Hidden network</label>
+  <button>Make the code</button>
+</form>
+<div class="qr" id="qr"></div>
+<output id="out" aria-live="polite"></output>
+<script src="../src/wifi-card.js"></script>
+<script>
+  document.getElementById('f').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var w = W2Wifi.wifi({
+      ssid: document.getElementById('ssid').value,
+      password: document.getElementById('pw').value,
+      security: document.getElementById('sec').value,
+      hidden: document.getElementById('hidden').checked
+    });
+    var out = document.getElementById('out'), box = document.getElementById('qr');
+    box.textContent = '';
+    if (!w.ok) { out.textContent = W2Wifi.labels.en.codes[w.code] || w.code; return; }
+    var qr = W2Wifi.encode(w.payload);
+    if (qr.ok === false) { out.textContent = W2Wifi.labels.en.codes[qr.code] || qr.code; return; }
+    // The SVG holds only the code's path (the typed text is never in the markup), so it is safe to insert.
+    box.innerHTML = W2Wifi.toSVG(qr, { title: 'Wi-Fi QR code' });
+    out.textContent = 'Point a phone camera at the code to join the network.' +
+      (w.warnings.length ? '\n' + w.warnings.map(function (k) { return W2Wifi.labels.en.warnings[k] || k; }).join('\n') : '');
+  });
+</script>
+</body>
+</html>

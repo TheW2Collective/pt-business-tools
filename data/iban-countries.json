@@ -1,0 +1,621 @@
+{
+ "source": "SWIFT IBAN registry (ISO 13616), via the public php-iban mirror; official rows only",
+ "url": "https://raw.githubusercontent.com/globalcitizen/php-iban/master/registry.txt",
+ "registry": "https://www.swift.com/standards/data-standards/iban-international-bank-account-number",
+ "read": "2026-12-23",
+ "recheck": "yearly; the registry adds a country now and then",
+ "countries": {
+  "AD": {
+   "length": 24,
+   "name": "Andorra",
+   "example": "AD1200012030200359100100",
+   "sepa": true
+  },
+  "AE": {
+   "length": 23,
+   "name": "United Arab Emirates",
+   "example": "AE070331234567890123456",
+   "sepa": false
+  },
+  "AL": {
+   "length": 28,
+   "name": "Albania",
+   "example": "AL47212110090000000235698741",
+   "sepa": true
+  },
+  "AT": {
+   "length": 20,
+   "name": "Austria",
+   "example": "AT611904300234573201",
+   "sepa": true
+  },
+  "AX": {
+   "length": 18,
+   "name": "Åland Islands",
+   "example": "AX2112345600000785",
+   "sepa": true
+  },
+  "AZ": {
+   "length": 28,
+   "name": "Azerbaijan",
+   "example": "AZ21NABZ00000000137010001944",
+   "sepa": false
+  },
+  "BA": {
+   "length": 20,
+   "name": "Bosnia and Herzegovina",
+   "example": "BA391290079401028494",
+   "sepa": false
+  },
+  "BE": {
+   "length": 16,
+   "name": "Belgium",
+   "example": "BE68539007547034",
+   "sepa": true
+  },
+  "BG": {
+   "length": 22,
+   "name": "Bulgaria",
+   "example": "BG80BNBG96611020345678",
+   "sepa": true
+  },
+  "BH": {
+   "length": 22,
+   "name": "Bahrain",
+   "example": "BH67BMAG00001299123456",
+   "sepa": false
+  },
+  "BI": {
+   "length": 27,
+   "name": "Burundi",
+   "example": "BI4210000100010000332045181",
+   "sepa": false
+  },
+  "BL": {
+   "length": 27,
+   "name": "Saint Barthélemy",
+   "example": "BL6820041010050500013M02606",
+   "sepa": true
+  },
+  "BR": {
+   "length": 29,
+   "name": "Brazil",
+   "example": "BR6699999A03000010009795493C1",
+   "sepa": false
+  },
+  "BY": {
+   "length": 28,
+   "name": "Belarus",
+   "example": "BY13NBRB3600900000002Z00AB00",
+   "sepa": false
+  },
+  "CH": {
+   "length": 21,
+   "name": "Switzerland",
+   "example": "CH9300762011623852957",
+   "sepa": true
+  },
+  "CR": {
+   "length": 22,
+   "name": "Costa Rica",
+   "example": "CR05015202001026284066",
+   "sepa": false
+  },
+  "CY": {
+   "length": 28,
+   "name": "Cyprus",
+   "example": "CY17002001280000001200527600",
+   "sepa": true
+  },
+  "CZ": {
+   "length": 24,
+   "name": "Czech Republic",
+   "example": "CZ6508000000192000145399",
+   "sepa": true
+  },
+  "DE": {
+   "length": 22,
+   "name": "Germany",
+   "example": "DE89370400440532013000",
+   "sepa": true
+  },
+  "DJ": {
+   "length": 27,
+   "name": "Djibouti",
+   "example": "DJ2100010000000154000100186",
+   "sepa": false
+  },
+  "DK": {
+   "length": 18,
+   "name": "Denmark",
+   "example": "DK5000400440116243",
+   "sepa": true
+  },
+  "DO": {
+   "length": 28,
+   "name": "Dominican Republic",
+   "example": "DO28BAGR00000001212453611324",
+   "sepa": false
+  },
+  "EE": {
+   "length": 20,
+   "name": "Estonia",
+   "example": "EE382200221020145685",
+   "sepa": true
+  },
+  "EG": {
+   "length": 29,
+   "name": "Egypt",
+   "example": "EG380019000500000000263180002",
+   "sepa": false
+  },
+  "ES": {
+   "length": 24,
+   "name": "Spain",
+   "example": "ES9121000418450200051332",
+   "sepa": true
+  },
+  "FI": {
+   "length": 18,
+   "name": "Finland",
+   "example": "FI2112345600000785",
+   "sepa": true
+  },
+  "FK": {
+   "length": 18,
+   "name": "Falkland Islands",
+   "example": "FK88SC123456789012",
+   "sepa": false
+  },
+  "FO": {
+   "length": 18,
+   "name": "Faroe Islands",
+   "example": "FO6264600001631634",
+   "sepa": false
+  },
+  "FR": {
+   "length": 27,
+   "name": "France",
+   "example": "FR1420041010050500013M02606",
+   "sepa": true
+  },
+  "GB": {
+   "length": 22,
+   "name": "United Kingdom",
+   "example": "GB29NWBK60161331926819",
+   "sepa": true
+  },
+  "GE": {
+   "length": 22,
+   "name": "Georgia",
+   "example": "GE29NB0000000101904917",
+   "sepa": false
+  },
+  "GF": {
+   "length": 27,
+   "name": "French Guiana",
+   "example": "GF4120041010050500013M02606",
+   "sepa": true
+  },
+  "GI": {
+   "length": 23,
+   "name": "Gibraltar",
+   "example": "GI75NWBK000000007099453",
+   "sepa": true
+  },
+  "GL": {
+   "length": 18,
+   "name": "Greenland",
+   "example": "GL8964710001000206",
+   "sepa": false
+  },
+  "GP": {
+   "length": 27,
+   "name": "Guadeloupe",
+   "example": "GP1120041010050500013M02606",
+   "sepa": true
+  },
+  "GR": {
+   "length": 27,
+   "name": "Greece",
+   "example": "GR1601101250000000012300695",
+   "sepa": true
+  },
+  "GT": {
+   "length": 28,
+   "name": "Guatemala",
+   "example": "GT82TRAJ01020000001210029690",
+   "sepa": false
+  },
+  "HN": {
+   "length": 28,
+   "name": "Honduras",
+   "example": "HN88CABF00000000000250005469",
+   "sepa": false
+  },
+  "HR": {
+   "length": 21,
+   "name": "Croatia",
+   "example": "HR1210010051863000160",
+   "sepa": true
+  },
+  "HU": {
+   "length": 28,
+   "name": "Hungary",
+   "example": "HU42117730161111101800000000",
+   "sepa": true
+  },
+  "IE": {
+   "length": 22,
+   "name": "Ireland",
+   "example": "IE29AIBK93115212345678",
+   "sepa": true
+  },
+  "IL": {
+   "length": 23,
+   "name": "Israel",
+   "example": "IL620108000000099999999",
+   "sepa": false
+  },
+  "IQ": {
+   "length": 23,
+   "name": "Iraq",
+   "example": "IQ98NBIQ850123456789012",
+   "sepa": false
+  },
+  "IS": {
+   "length": 26,
+   "name": "Iceland",
+   "example": "IS140159260076545510730339",
+   "sepa": true
+  },
+  "IT": {
+   "length": 27,
+   "name": "Italy",
+   "example": "IT60X0542811101000000123456",
+   "sepa": true
+  },
+  "JO": {
+   "length": 30,
+   "name": "Jordan",
+   "example": "JO94CBJO0010000000000131000302",
+   "sepa": false
+  },
+  "KW": {
+   "length": 30,
+   "name": "Kuwait",
+   "example": "KW81CBKU0000000000001234560101",
+   "sepa": false
+  },
+  "KZ": {
+   "length": 20,
+   "name": "Kazakhstan",
+   "example": "KZ86125KZT5004100100",
+   "sepa": false
+  },
+  "LB": {
+   "length": 28,
+   "name": "Lebanon",
+   "example": "LB62099900000001001901229114",
+   "sepa": false
+  },
+  "LC": {
+   "length": 32,
+   "name": "Saint Lucia",
+   "example": "LC55HEMM000100010012001200023015",
+   "sepa": false
+  },
+  "LI": {
+   "length": 21,
+   "name": "Liechtenstein",
+   "example": "LI21088100002324013AA",
+   "sepa": true
+  },
+  "LT": {
+   "length": 20,
+   "name": "Lithuania",
+   "example": "LT121000011101001000",
+   "sepa": true
+  },
+  "LU": {
+   "length": 20,
+   "name": "Luxembourg",
+   "example": "LU280019400644750000",
+   "sepa": true
+  },
+  "LV": {
+   "length": 21,
+   "name": "Latvia",
+   "example": "LV80BANK0000435195001",
+   "sepa": true
+  },
+  "LY": {
+   "length": 25,
+   "name": "Libya",
+   "example": "LY83002048000020100120361",
+   "sepa": false
+  },
+  "MC": {
+   "length": 27,
+   "name": "Monaco",
+   "example": "MC5811222000010123456789030",
+   "sepa": true
+  },
+  "MD": {
+   "length": 24,
+   "name": "Moldova",
+   "example": "MD24AG000225100013104168",
+   "sepa": true
+  },
+  "ME": {
+   "length": 22,
+   "name": "Montenegro",
+   "example": "ME25505000012345678951",
+   "sepa": true
+  },
+  "MF": {
+   "length": 27,
+   "name": "Saint Martin (French Part)",
+   "example": "MF8420041010050500013M02606",
+   "sepa": true
+  },
+  "MK": {
+   "length": 19,
+   "name": "North Macedonia",
+   "example": "MK07250120000058984",
+   "sepa": true
+  },
+  "MN": {
+   "length": 20,
+   "name": "Mongolia",
+   "example": "MN121234123456789123",
+   "sepa": false
+  },
+  "MQ": {
+   "length": 27,
+   "name": "Martinique",
+   "example": "MQ5120041010050500013M02606",
+   "sepa": true
+  },
+  "MR": {
+   "length": 27,
+   "name": "Mauritania",
+   "example": "MR1300020001010000123456753",
+   "sepa": false
+  },
+  "MT": {
+   "length": 31,
+   "name": "Malta",
+   "example": "MT84MALT011000012345MTLCAST001S",
+   "sepa": true
+  },
+  "MU": {
+   "length": 30,
+   "name": "Mauritius",
+   "example": "MU17BOMM0101101030300200000MUR",
+   "sepa": false
+  },
+  "NC": {
+   "length": 27,
+   "name": "New Caledonia",
+   "example": "NC8420041010050500013M02606",
+   "sepa": false
+  },
+  "NI": {
+   "length": 28,
+   "name": "Nicaragua",
+   "example": "NI45BAPR00000013000003558124",
+   "sepa": false
+  },
+  "NL": {
+   "length": 18,
+   "name": "Netherlands",
+   "example": "NL91ABNA0417164300",
+   "sepa": true
+  },
+  "NO": {
+   "length": 15,
+   "name": "Norway",
+   "example": "NO9386011117947",
+   "sepa": true
+  },
+  "OM": {
+   "length": 23,
+   "name": "Oman",
+   "example": "OM810180000001299123456",
+   "sepa": false
+  },
+  "PF": {
+   "length": 27,
+   "name": "French Polynesia",
+   "example": "PF5720041010050500013M02606",
+   "sepa": false
+  },
+  "PK": {
+   "length": 24,
+   "name": "Pakistan",
+   "example": "PK36SCBL0000001123456702",
+   "sepa": false
+  },
+  "PL": {
+   "length": 28,
+   "name": "Poland",
+   "example": "PL61109010140000071219812874",
+   "sepa": true
+  },
+  "PM": {
+   "length": 27,
+   "name": "Saint-Pierre and Miquelon",
+   "example": "PM3620041010050500013M02606",
+   "sepa": true
+  },
+  "PS": {
+   "length": 29,
+   "name": "Palestine",
+   "example": "PS92PALS000000000400123456702",
+   "sepa": false
+  },
+  "PT": {
+   "length": 25,
+   "name": "Portugal",
+   "example": "PT50000201231234567890154",
+   "sepa": true
+  },
+  "QA": {
+   "length": 29,
+   "name": "Qatar",
+   "example": "QA58DOHB00001234567890ABCDEFG",
+   "sepa": false
+  },
+  "RE": {
+   "length": 27,
+   "name": "Réunion",
+   "example": "RE4220041010050500013M02606",
+   "sepa": true
+  },
+  "RO": {
+   "length": 24,
+   "name": "Romania",
+   "example": "RO49AAAA1B31007593840000",
+   "sepa": true
+  },
+  "RS": {
+   "length": 22,
+   "name": "Serbia",
+   "example": "RS35260005601001611379",
+   "sepa": true
+  },
+  "RU": {
+   "length": 33,
+   "name": "Russian Federation",
+   "example": "RU0304452522540817810538091310419",
+   "sepa": false
+  },
+  "SA": {
+   "length": 24,
+   "name": "Saudi Arabia",
+   "example": "SA0380000000608010167519",
+   "sepa": false
+  },
+  "SC": {
+   "length": 31,
+   "name": "Seychelles",
+   "example": "SC18SSCB11010000000000001497USD",
+   "sepa": false
+  },
+  "SD": {
+   "length": 18,
+   "name": "Sudan",
+   "example": "SD2129010501234001",
+   "sepa": false
+  },
+  "SE": {
+   "length": 24,
+   "name": "Sweden",
+   "example": "SE4550000000058398257466",
+   "sepa": true
+  },
+  "SI": {
+   "length": 19,
+   "name": "Slovenia",
+   "example": "SI56263300012039086",
+   "sepa": true
+  },
+  "SK": {
+   "length": 24,
+   "name": "Slovakia",
+   "example": "SK3112000000198742637541",
+   "sepa": true
+  },
+  "SM": {
+   "length": 27,
+   "name": "San Marino",
+   "example": "SM86U0322509800000000270100",
+   "sepa": true
+  },
+  "SO": {
+   "length": 23,
+   "name": "Somalia",
+   "example": "SO211000001001000100141",
+   "sepa": false
+  },
+  "ST": {
+   "length": 25,
+   "name": "São Tomé and Príncipe",
+   "example": "ST23000100010051845310146",
+   "sepa": false
+  },
+  "SV": {
+   "length": 28,
+   "name": "El Salvador",
+   "example": "SV62CENR00000000000000700025",
+   "sepa": false
+  },
+  "TF": {
+   "length": 27,
+   "name": "French Southern Territories",
+   "example": "TF2120041010050500013M02606",
+   "sepa": false
+  },
+  "TL": {
+   "length": 23,
+   "name": "Timor-Leste",
+   "example": "TL380080012345678910157",
+   "sepa": false
+  },
+  "TN": {
+   "length": 24,
+   "name": "Tunisia",
+   "example": "TN5910006035183598478831",
+   "sepa": false
+  },
+  "TR": {
+   "length": 26,
+   "name": "Turkey",
+   "example": "TR330006100519786457841326",
+   "sepa": false
+  },
+  "UA": {
+   "length": 29,
+   "name": "Ukraine",
+   "example": "UA213223130000026007233566001",
+   "sepa": false
+  },
+  "VA": {
+   "length": 22,
+   "name": "Vatican (Holy See)",
+   "example": "VA59001123000012345678",
+   "sepa": true
+  },
+  "VG": {
+   "length": 24,
+   "name": "British Virgin Islands",
+   "example": "VG96VPVG0000012345678901",
+   "sepa": false
+  },
+  "WF": {
+   "length": 27,
+   "name": "Wallis and Futuna",
+   "example": "WF9120041010050500013M02606",
+   "sepa": false
+  },
+  "XK": {
+   "length": 20,
+   "name": "Kosovo",
+   "example": "XK051212012345678906",
+   "sepa": false
+  },
+  "YE": {
+   "length": 30,
+   "name": "Yemen",
+   "example": "YE15CBYE0001018861234567891234",
+   "sepa": false
+  },
+  "YT": {
+   "length": 27,
+   "name": "Mayotte",
+   "example": "YT3120041010050500013M02606",
+   "sepa": true
+  }
+ }
+}

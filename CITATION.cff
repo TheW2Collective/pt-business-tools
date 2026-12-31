@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Se usar este código, cite-o assim. / If you use this software, please cite it as below."
+type: software
+title: "pt-business-tools: NIF, IBAN, juros de mora and Wi-Fi QR in plain JavaScript"
+abstract: "Three small JavaScript engines with no dependencies: Portuguese NIF/NIPC and IBAN/NIB check digits with the Banco de Portugal bank list, late-payment interest (juros de mora) with the official rate of every semester since 2020, and a Wi-Fi QR code encoder. Tested with node --test."
+authors:
+  - name: "The W2 Collective"
+    website: "https://thew2collective.com/"
+    city: "Funchal"
+    region: "Madeira"
+    country: "PT"
+repository-code: "https://github.com/TheW2Collective/pt-business-tools"
+url: "https://thew2collective.com/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - Portugal
+  - NIF
+  - NIPC
+  - IBAN
+  - NIB
+  - validator
+  - juros de mora
+  - late-payment interest
+  - QR code
+  - Wi-Fi

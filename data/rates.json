@@ -1,0 +1,147 @@
+{
+ "about": "Taxas supletivas de juros moratórios (Portaria 277/2013, art. 2.º and 3.º). One row per semester: s3 = credits of commercial businesses, § 3.º art. 102.º Código Comercial (ECB rate + 7 pp); dl62 = commercial transactions, § 5.º art. 102.º and DL 62/2013 (ECB rate + 8 pp). Figures typed from each notice (Aviso) in the Diário da República, 2.ª série, never computed from the ECB rate.",
+ "portaria": {
+  "ref": "Portaria n.º 277/2013, de 26 de agosto",
+  "url": "https://diariodarepublica.pt/dr/detalhe/portaria/277-2013-499511"
+ },
+ "civil": {
+  "rate": 4.0,
+  "ref": "Portaria n.º 291/2003, de 8 de abril, 1.º (Código Civil, art. 559.º, n.º 1)",
+  "from": "2003-05-01",
+  "url": "https://diariodarepublica.pt/dr/detalhe/portaria/291-2003-223663"
+ },
+ "checked": "2026-12-23",
+ "next": {
+  "from": "2027-01-01",
+  "due": "2027-01-15",
+  "status": "TODO: notice for the 1st semester of 2027 not yet published on 2026-12-23 (Portaria 277/2013 art. 3.º: published by 15 January). Add a row when it is out; until then the engine refuses dates from 2027-01-01."
+ },
+ "semesters": [
+  {
+   "from": "2020-01-01",
+   "to": "2020-06-30",
+   "s3": 7.0,
+   "dl62": 8.0,
+   "aviso": "Aviso n.º 1568/2020",
+   "dr": "Diário da República n.º 21/2020, 2.ª série, 2020-01-30",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_1568_2020.pdf"
+  },
+  {
+   "from": "2020-07-01",
+   "to": "2020-12-31",
+   "s3": 7.0,
+   "dl62": 8.0,
+   "aviso": "Aviso n.º 10974/2020",
+   "dr": "Diário da República n.º 146/2020, 2.ª série, 2020-07-29",
+   "url": "https://diariodarepublica.pt/dr/detalhe/aviso/10974-2020-138963755"
+  },
+  {
+   "from": "2021-01-01",
+   "to": "2021-06-30",
+   "s3": 7.0,
+   "dl62": 8.0,
+   "aviso": "Aviso n.º 2239/2021",
+   "dr": "Diário da República n.º 24/2021, 2.ª série, 2021-02-04",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_2239_2021.pdf"
+  },
+  {
+   "from": "2021-07-01",
+   "to": "2021-12-31",
+   "s3": 7.0,
+   "dl62": 8.0,
+   "aviso": "Aviso n.º 13486/2021",
+   "dr": "Diário da República n.º 137/2021, 2.ª série, 2021-07-16",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_13486_2021.pdf"
+  },
+  {
+   "from": "2022-01-01",
+   "to": "2022-06-30",
+   "s3": 7.0,
+   "dl62": 8.0,
+   "aviso": "Aviso n.º 1535/2022",
+   "dr": "Diário da República n.º 17/2022, 2.ª série, 2022-01-25",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_1535_2022.pdf"
+  },
+  {
+   "from": "2022-07-01",
+   "to": "2022-12-31",
+   "s3": 7.0,
+   "dl62": 8.0,
+   "aviso": "Aviso n.º 13997/2022",
+   "dr": "Diário da República n.º 135/2022, 2.ª série, 2022-07-14",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_13997_2022.pdf"
+  },
+  {
+   "from": "2023-01-01",
+   "to": "2023-06-30",
+   "s3": 9.5,
+   "dl62": 10.5,
+   "aviso": "Aviso n.º 1672/2023",
+   "dr": "Diário da República n.º 18/2023, 2.ª série, 2023-01-25",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_1672_2023.pdf"
+  },
+  {
+   "from": "2023-07-01",
+   "to": "2023-12-31",
+   "s3": 11.0,
+   "dl62": 12.0,
+   "aviso": "Aviso n.º 14922/2023",
+   "dr": "Diário da República n.º 154/2023, 2.ª série, 2023-08-09",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_14922_2023.pdf"
+  },
+  {
+   "from": "2024-01-01",
+   "to": "2024-06-30",
+   "s3": 11.5,
+   "dl62": 12.5,
+   "aviso": "Aviso n.º 1850/2024",
+   "dr": "Diário da República n.º 18/2024, 2.ª série, 2024-01-25",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_1850_2024.pdf"
+  },
+  {
+   "from": "2024-07-01",
+   "to": "2024-12-31",
+   "s3": 11.25,
+   "dl62": 12.25,
+   "aviso": "Aviso n.º 14751/2024/2",
+   "dr": "Diário da República n.º 138/2024, 2.ª série, 2024-07-18",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_14751_2024_2.pdf"
+  },
+  {
+   "from": "2025-01-01",
+   "to": "2025-06-30",
+   "s3": 10.15,
+   "dl62": 11.15,
+   "aviso": "Aviso n.º 1278/2025/2",
+   "dr": "Diário da República n.º 10/2025, 2.ª série, 2025-01-15",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_1278_2025_2.pdf"
+  },
+  {
+   "from": "2025-07-01",
+   "to": "2025-12-31",
+   "s3": 9.15,
+   "dl62": 10.15,
+   "aviso": "Aviso n.º 16792/2025/2",
+   "dr": "Diário da República n.º 129/2025, 2.ª série, 2025-07-08",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Aviso_16792_2025_2.pdf"
+  },
+  {
+   "from": "2026-01-01",
+   "to": "2026-06-30",
+   "s3": 9.15,
+   "dl62": 10.15,
+   "aviso": "Aviso n.º 822/2026/2",
+   "dr": "Diário da República n.º 11/2026, 2.ª série, 2026-01-16",
+   "url": "https://at.madeira.gov.pt/ficheiros/aviso-822-2026-2.pdf"
+  },
+  {
+   "from": "2026-07-01",
+   "to": "2026-12-31",
+   "s3": 9.4,
+   "dl62": 10.4,
+   "aviso": "Aviso n.º 16623/2026/2",
+   "dr": "Diário da República n.º 127/2026, 2.ª série, 2026-07-03",
+   "url": "https://lexpoint.pt/conteudos/1073/147220/legislacao/aviso-no-1662320262-dr-no-1272026-serie-ii-de-03072026"
+  }
+ ]
+}
